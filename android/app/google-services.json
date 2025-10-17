@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1042574927003",
+    "project_id": "cet140quiz",
+    "storage_bucket": "cet140quiz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1042574927003:android:a43a58523ab2db3bca923e",
+        "android_client_info": {
+          "package_name": "com.example.cet140quiz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8H7oEYjH8mOmHwsyiRvtIu01LaZVXgEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1042574927003:android:26ba396e0619dc10ca923e",
+        "android_client_info": {
+          "package_name": "com.example.cet140quiz2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8H7oEYjH8mOmHwsyiRvtIu01LaZVXgEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
